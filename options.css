@@ -1,0 +1,5 @@
+body { max-width: 400px; margin: 20px auto; font-family: sans-serif; }
+#buttons-list { margin-bottom: 20px; }
+.button-config { border: 1px solid #ccc; padding: 10px; margin-bottom: 10px; border-radius: 6px; }
+.button-config input[type="text"] { width: 80%; }
+.button-config label { display: block; margin-top: 6px; }
