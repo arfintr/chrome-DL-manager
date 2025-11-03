@@ -1,8 +1,8 @@
 // options.js: Handles settings page logic
 const DEFAULT_BUTTONS = [
-  { name: "Download 1", folder: "", icon: "🔽" },
-  { name: "Download 2", folder: "", icon: "🔽" },
-  { name: "Download 3", folder: "", icon: "🔽" }
+  { name: "Downloads", folder: "", icon: "🔽" },
+  { name: "Papers", folder: "", icon: "📄" },
+  { name: "Misc", folder: "", icon: "🗃️" }
 ];
 
 function saveButtons(buttons) {
